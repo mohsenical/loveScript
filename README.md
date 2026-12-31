@@ -1,12 +1,15 @@
+
+<div dir="rtl">
+
 <div align="center">
 
-# 🌹 Heart to Rose
+# 🌹 از قلب تا گل رز
 
-**A scroll-driven WebGL animation: a heart made of letters turns into a blooming rose.**
+**انیمیشنی با WebGL که با اسکرول، قلبی ساخته‌شده از حروف را به گل رز تبدیل می‌کند.**
 
 <br>
 
-[![Live Demo](https://img.shields.io/badge/✨_Live_Demo-Open_Site-ff1f86?style=for-the-badge&labelColor=111111)](https://arina-one.vercel.app)
+[![مشاهده سایت](https://img.shields.io/badge/✨_Live_Demo-Open_Site-ff1f86?style=for-the-badge&labelColor=111111)](https://arina-one.vercel.app)
 
 <br>
 
@@ -19,21 +22,21 @@
 
 ---
 
-## ✨ Features
+## ✨ ویژگی‌ها
 
-- Thousands of letters rendered on the GPU for smooth motion
-- Scroll to rotate the heart and watch it bloom into a rose
-- Pure JavaScript, no libraries or build step
-- Stays sharp when you pinch to zoom
+- رسم هزاران حرف با کارت گرافیک برای حرکت نرم
+- چرخش قلب و شکفتن گل رز با اسکرول
+- جاوااسکریپت خالص، بدون کتابخانه و مرحلهٔ build
+- حفظ وضوح هنگام زوم
 
-## 🚀 Run locally
+## 🚀 اجرای محلی
 
-Clone the repository and open `index.html` in your browser.
+ریپو را کلون کنید و فایل `index.html` را در مرورگر باز کنید.
 
-## 📁 Structure
+## 📁 ساختار پروژه
 
-```
-index.html   page markup
-style.css    layout and glow
-script.js    geometry, shaders and scroll logic
-```
+- `index.html` : ساختار صفحه
+- `style.css` : چیدمان و درخشش پس‌زمینه
+- `script.js` : هندسه، شیدرها و منطق اسکرول
+
+</div>
